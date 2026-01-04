@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SampleDSA/SampleDSA.vcxproj" Id="e015650b-2448-498a-9469-a29998e141ab" />
+</Solution>
